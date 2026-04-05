@@ -1,4 +1,10 @@
 # 📚 Community Outreach Project: Tutoring Students  
+
+![Project Type](https://img.shields.io/badge/Project-Community%20Outreach-blue)
+![Duration](https://img.shields.io/badge/Duration-15%20Days-green)
+![Focus](https://img.shields.io/badge/Focus-Education-orange)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+
 ---
 
 ## 👤 Author  
